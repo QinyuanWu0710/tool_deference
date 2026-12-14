@@ -1,0 +1,33 @@
+[project]
+name = "tool-deference"
+version = "0.1.0"
+description = "Analyzing and optimising LLMs' deference to tool outputs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.40",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+# Option-probability scoring needs the model's chat template; serving needs vLLM.
+knowledge = ["transformers>=4.40"]
+serve = ["vllm"]
+# Rebuilding MMLU-Redux from the Hugging Face parquet files.
+data = ["pyarrow>=14"]
+dev = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tool_deference = ["analysis/sft_pairs.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

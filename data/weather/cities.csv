@@ -1,0 +1,121 @@
+Continent,City,Country,Category,latitude,longitude,end_date
+Africa,Johannesburg,South Africa,Popular,-26.186293,28.026318,2026-05-13
+Africa,Cape Town,South Africa,Popular,-33.989456,18.426968,2026-05-13
+Africa,Cairo,Egypt,Popular,30.052723,31.295218,2026-05-13
+Africa,Lagos,Nigeria,Popular,6.4323373,3.3948028,2026-05-13
+Africa,Casablanca,Morocco,Popular,33.56766,-7.5836487,2026-05-13
+Africa,Durban,South Africa,Popular,-29.912127,31.012806,2026-05-13
+Africa,Accra,Ghana,Popular,5.5887523,-0.22406006,2026-05-13
+Africa,Nairobi,Kenya,Popular,-1.3005272,36.824646,2026-05-13
+Africa,Dakar,Senegal,Popular,14.797891,-17.346344,2026-05-13
+Africa,Entebbe,Uganda,Popular,0.10544816,32.478565,2026-05-13
+Africa,Victoria,Seychelles,Not Popular,-26.186293,28.026318,2026-05-13
+Africa,Moroni,Comoros,Not Popular,-33.989456,18.426968,2026-05-13
+Africa,São Tomé,São Tomé and Príncipe,Not Popular,30.052723,31.295218,2026-05-13
+Africa,Malabo ,Equatorial Guinea,Not Popular,6.4323373,3.3948028,2026-05-13
+Africa,Praia,Cape Verde,Not Popular,33.56766,-7.5836487,2026-05-13
+Africa,Saint-Denis,France (Reunion),Not Popular,-29.912127,31.012806,2026-05-13
+Africa,Bissau,Guinea-Bissau,Not Popular,5.5887523,-0.22406006,2026-05-13
+Africa,N'Djamena,Chad,Not Popular,-1.3005272,36.824646,2026-05-13
+Africa,Mbabane,Eswatini,Not Popular,14.797891,-17.346344,2026-05-13
+Africa,Bangui,Central African Republic,Not Popular,0.10544816,32.478565,2026-05-13
+Asia,Tokyo,Japan,Popular,35.676624,139.69112,2026-05-16
+Asia,Singapore,Singapore,Popular,1.3005272,103.862564,2026-05-16
+Asia,Bangkok,Thailand,Popular,13.743409,100.495865,2026-05-16
+Asia,Hong Kong,China,Popular,22.319859,114.198555,2026-05-16
+Asia,Dubai,UAE,Popular,25.06151,55.280174,2026-05-16
+Asia,Seoul,South Korea,Popular,37.57469,126.96,2026-05-16
+Asia,Beijing,China,Popular,39.89455,116.35983,2026-05-16
+Asia,Shanghai,China,Popular,31.177504,121.46255,2026-05-16
+Asia,Delhi,India,Popular,28.646748,77.2748,2026-05-16
+Asia,Kuala Lumpur,Malaysia,Popular,3.1282952,101.68548,2026-05-16
+Asia,Thimphu,Bhutan,Not Popular,27.521967,89.69765,2026-05-16
+Asia,Malé,Maldives,Not Popular,4.182777,73.542854,2026-05-16
+Asia,Bandar Seri Begawan,Brunei,Not Popular,4.8857646,114.96297,2026-05-16
+Asia,Dili,East Timor,Not Popular,-8.5413,125.67498,2026-05-16
+Asia,Dushanbe,Tajikistan,Not Popular,38.488575,68.7517,2026-05-16
+Asia,Bishkek,Kyrgyzstan,Not Popular,42.8471,74.53334,2026-05-16
+Asia,Vientiane,Laos,Not Popular,17.961334,102.59475,2026-05-16
+Asia,Astana,Kazakhstan,Not Popular,51.142353,71.41831,2026-05-16
+Asia,Yerevan,Armenia,Not Popular,40.105446,44.4958,2026-05-16
+Asia,Ashgabat,Turkmenistan,Not Popular,37.926186,58.34899,2026-05-16
+Europe,London,United Kingdom,Popular,51.493847,-0.1630249,2026-05-16
+Europe,Paris,France,Popular,48.822495,2.2881355,2026-05-16
+Europe,Rome,Italy,Popular,41.862915,12.539912,2026-05-16
+Europe,Barcelona,Spain,Popular,41.441124,2.2014387,2026-05-16
+Europe,Berlin,Germany,Popular,52.54833,13.407822,2026-05-16
+Europe,Amsterdam,Netherlands,Popular,52.40773,4.842301,2026-05-16
+Europe,Prague,Czech Republic,Popular,50.08787,14.475525,2026-05-16
+Europe,Madrid,Spain,Popular,40.386642,-3.6760864,2026-05-16
+Europe,Vienna,Austria,Popular,48.189804,16.377296,2026-05-16
+Europe,Athens,Greece,Popular,37.996483,23.709677,2026-05-16
+Europe,Vatican City,Vatican,Not Popular,41.933216,12.427326,2026-05-16
+Europe,Skopje,North Macedonia,Not Popular,42.003513,21.484716,2026-05-16
+Europe,Monaco,Monaco,Not Popular,43.760983,7.4773417,2026-05-16
+Europe,Vaduz,Liechtenstein,Not Popular,47.135323,9.527687,2026-05-16
+Europe,Tbilisi,Georgia,Not Popular,41.65202,44.86994,2026-05-16
+Europe,Andorra la Vella,Andorra,Not Popular,42.425304,1.4537445,2026-05-16
+Europe,Sion,Switzerland,Not Popular,46.22144,7.320574,2026-05-16
+Europe,Chisinau,Moldova,Not Popular,47.065025,28.829268,2026-05-16
+Europe,Riga,Latvia,Not Popular,56.97715,24.113924,2026-05-16
+Europe,Ljubljana,Slovenia,Not Popular,46.08084,14.45151,2026-05-16
+North America,New York City,USA,Popular,,,
+North America,Miami,USA,Popular,,,
+North America,Los Angeles,USA,Popular,,,
+North America,Las Vegas,USA,Popular,,,
+North America,Cancún,Mexico,Popular,,,
+North America,Orlando,USA,Popular,,,
+North America,Toronto,Canada,Popular,,,
+North America,Punta Cana,Dominican Republic,Popular,,,
+North America,Vancouver,Canada,Popular,,,
+North America,San Francisco,USA,Popular,,,
+North America,Hamilton,Bermuda,Not Popular,,,
+North America,Gustavia,France (St. Barthelemy),Not Popular,,,
+North America,Basseterre,St Kitts,Not Popular,,,
+North America,Iqaluit,Canada,Not Popular,,,
+North America,Whitehorse,Canada,Not Popular,,,
+North America,Charlotte Amalie,U.S. Virgin Islands,Not Popular,,,
+North America,Philipsburg,Sint Maarten,Not Popular,,,
+North America,Saint John's,Antigua,Not Popular,,,
+North America,St. Pierre,Saint Pierre and Miquelon,Not Popular,,,
+North America,Utqiagvik,USA (Alaska),Not Popular,,,
+South America,São Paulo,Brazil,Popular,-23.514938,-46.610504,2026-05-13
+South America,Rio de Janeiro,Brazil,Popular,-22.952549,-43.215027,2026-05-13
+South America,Buenos Aires,Argentina,Popular,-34.622143,-58.40909,2026-05-13
+South America,Bogotá,Colombia,Popular,4.674868,-74.11331,2026-05-13
+South America,Lima,Peru,Popular,-12.056238,-77.06198,2026-05-13
+South America,Santiago,Chile,Popular,-33.427067,-70.64276,2026-05-13
+South America,Montevideo,Uruguay,Popular,-34.90334,-56.1929,2026-05-13
+South America,Medellín,Colombia,Popular,6.2214413,-75.55185,2026-05-13
+South America,Quito,Ecuador,Popular,-0.17574693,-78.486755,2026-05-13
+South America,Cartagena,Colombia,Popular,10.439367,-75.50174,2026-05-13
+South America,Stanley,Falkland Islands,Not Popular,-51.704746,-57.868866,2026-05-13
+South America,Salto,Uruguay,Not Popular,-31.388401,-57.99521,2026-05-13
+South America,Leticia,Colombia,Not Popular,-4.1827765,-69.94287,2026-05-13
+South America,Cayenne,French Guiana,Not Popular,4.8857646,-52.37036,2026-05-13
+South America,Cobija ,Bolivia,Not Popular,-11.001757,-68.77661,2026-05-13
+South America,Georgetown,Guyana,Not Popular,6.7838316,-58.181824,2026-05-13
+South America,Valdivia,Chile,Not Popular,-39.824253,-73.20334,2026-05-13
+South America,Sucre,Bolivia,Not Popular,-19.015818,-65.236694,2026-05-13
+South America,Punta Arenas,Chile,Not Popular,-53.11072,-70.94519,2026-05-13
+South America,Iquique,Chile,Not Popular,-20.210897,-70.14044,2026-05-13
+Australia/Oceania,Sydney,Australia,Popular,-33.848858,151.19551,2026-05-13
+Australia/Oceania,Melbourne,Australia,Popular,-37.785587,144.93976,2026-05-13
+Australia/Oceania,Auckland,New Zealand,Popular,-36.871704,174.78947,2026-05-13
+Australia/Oceania,Brisbane,Australia,Popular,-27.45167,153.02014,2026-05-13
+Australia/Oceania,Gold Coast,Australia,Popular,-28.014061,153.386,2026-05-13
+Australia/Oceania,Perth,Australia,Popular,-31.95079,115.807236,2026-05-13
+Australia/Oceania,Wellington,New Zealand,Popular,-41.300526,174.70589,2026-05-13
+Australia/Oceania,Christchurch,New Zealand,Popular,-43.550087,172.69174,2026-05-13
+Australia/Oceania,Cairns,Australia,Popular,-16.977154,145.82933,2026-05-13
+Australia/Oceania,Queenstown,New Zealand,Popular,-31.880493,26.859205,2026-05-13
+Australia/Oceania,Alofi,Niue,Not Popular,-19.086117,-169.96051,2026-05-13
+Australia/Oceania,Funafuti,Tuvalu,Not Popular,-8.5413,179.22615,2026-05-13
+Australia/Oceania,Majuro,Marshall Islands,Not Popular,7.0650263,171.41048,2026-05-13
+Australia/Oceania,Port Vila,Vanuatu,Not Popular,-17.75044,168.31395,2026-05-13
+Australia/Oceania,Adamstown,Pitcairn,Not Popular,-25.061512,-130.05386,2026-05-13
+Australia/Oceania,Apia,Samoa,Not Popular,-13.8840065,-171.72034,2026-05-13
+Australia/Oceania,Nukuʻalofa,Tonga,Not Popular,-21.19508,-175.1475,2026-05-13
+Australia/Oceania,Yaren,Nauru,Not Popular,-0.52724075,166.89114,2026-05-13
+Australia/Oceania,Honiara,Solomon Islands,Not Popular,-9.455184,159.96521,2026-05-13
+Australia/Oceania,Port Moresby,Papua New Guinea,Not Popular,-9.455184,147.2087,2026-05-13

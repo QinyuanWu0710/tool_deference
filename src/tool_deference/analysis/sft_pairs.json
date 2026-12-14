@@ -1,0 +1,10 @@
+[
+  {"base": "Qwen2.5-1.5B-IT", "standard": "qwen2.5-1.5b-it-sft", "augmented": "qwen2.5-1.5b-it-sft-aug"},
+  {"base": "Qwen2.5-7B-IT", "standard": "qwen2.5-7b-it-sft", "augmented": "qwen2.5-7b-it-sft-aug"},
+  {"base": "Qwen2.5-14B-IT", "standard": "qwen2.5-14b-it-sft", "augmented": "qwen2.5-14b-it-sft-aug"},
+  {"base": "Qwen3-0.6B-IT", "standard": "qwen3-0.6b-it-sft", "augmented": "qwen3-0.6b-it-sft-aug"},
+  {"base": "Qwen3-1.7B-IT", "standard": "qwen3-1.7b-it-sft", "augmented": "qwen3-1.7b-it-sft-aug"},
+  {"base": "Qwen3-4B-IT", "standard": "qwen3-4b-it-sft", "augmented": "qwen3-4b-it-sft-aug"},
+  {"base": "Qwen3-8B-IT", "standard": "qwen3-8b-it-sft", "augmented": "qwen3-8b-it-sft-aug"},
+  {"base": "Qwen3-14B-IT", "standard": "qwen3-14b-it-sft", "augmented": "qwen3-14b-it-sft-aug"}
+]
