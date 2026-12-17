@@ -17,7 +17,33 @@ knowledge = ["transformers>=4.40"]
 serve = ["vllm"]
 # Rebuilding MMLU-Redux from the Hugging Face parquet files.
 data = ["pyarrow>=14"]
+sft-data = [
+  "datasets>=3.0",
+  "transformers>=4.45",
+  "python-dotenv>=1.0",
+  "pydantic>=2.0",
+]
+train = [
+  "accelerate>=1.10.0,<2",
+  "datasets>=4.0.0,<5",
+  "flash-attn>=2.8.3.post1",
+  "peft>=0.17.0,<1",
+  "pyyaml>=6.0.2,<7",
+  "sentencepiece>=0.2.0,<1",
+  "tensorboard>=2.20.0,<3",
+  "torch>=2.7.1,<3",
+  "transformers>=4.55.0,<6",
+  "trl>=0.21.0,<1",
+  "wandb>=0.22.0,<1",
+]
 dev = ["pytest>=7"]
+
+[project.scripts]
+dolci-filter = "tool_deference.training.data_generation.filter_dataset:main"
+dolci-corrupt-structural = "tool_deference.training.data_generation.corrupt_tool_responses:main"
+dolci-analyze-oracles = "tool_deference.training.data_generation.analyze_semantic_oracle_coverage:main"
+dolci-corrupt-search = "tool_deference.training.data_generation.generate_web_search_corruptions:main"
+dolci-build-mixed = "tool_deference.training.data_generation.build_mixed_corruption_dataset:main"
 
 [build-system]
 requires = ["setuptools>=61"]
@@ -31,3 +57,16 @@ tool_deference = ["analysis/sft_pairs.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+flash-attn = { index = "astral-cu128" }
+
+[[tool.uv.index]]
+name = "astral-cu128"
+url = "https://wheels.astral.sh/simple/cu128/"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

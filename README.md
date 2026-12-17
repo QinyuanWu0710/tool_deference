@@ -16,7 +16,7 @@ analysis that produces every table and figure in the paper.
 ## Installation
 
 ```bash
-pip install -e ".[knowledge,dev]"   # add ".[serve]" for vLLM, ".[data]" to rebuild MMLU-Redux
+pip install -e ".[knowledge,dev]"   # add ".[serve]", ".[sft-data]", or ".[train]" as needed
 ```
 
 Python ≥ 3.10. Open-weight models are served with vLLM's OpenAI-compatible server; GPT models use the OpenAI
@@ -42,6 +42,9 @@ STEPS=web_pages bash scripts/prepare_data.sh
 
 `scripts/prepare_data.sh` can also rebuild the other datasets from scratch (SimpleQA distractor generation
 needs `OPENAI_API_KEY`).
+
+The deterministic Dolci subset and wrong-tool SFT datasets are built with the
+pipeline documented in [`training/README.md`](training/README.md).
 
 ## Reproducing the paper
 
@@ -114,9 +117,10 @@ src/tool_deference/
   data/        dataset builders
   labeling/    temperature extraction and concern rules (Appendix C)
   analysis/    tables, figures and classifiers
+  training/    Dolci parsing and wrong-tool SFT data generators
 scripts/       launchers
 data/          shipped datasets
-training/      wrong-tool-augmented SFT (Section 6.2)
+training/      wrong-tool-augmented SFT instructions (Section 6.2)
 tests/         unit tests (no network or GPU): `pytest`
 ```
 
