@@ -47,14 +47,14 @@ The deterministic Dolci subset and wrong-tool SFT datasets are built with the
 pipeline documented in [`training/README.md`](training/README.md).
 
 For the SFT experiments, use the published
-[`clean 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-clean)
+[`clean 10K`](https://huggingface.co/datasets/Tool-Deference/dolci-tool-use-10k-clean)
 and
-[`wrong-tool-augmented 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-augmented)
+[`wrong-tool-augmented 10K`](https://huggingface.co/datasets/Tool-Deference/dolci-tool-use-10k-augmented)
 datasets. The training guide also documents how to regenerate both artifacts
 from the original Dolci dataset for auditing or customization.
 
 Released clean and augmented checkpoints are grouped in the
-[`Tool Error Analysis Finetuning` model collection](https://huggingface.co/collections/aflah/tool-error-analysis-finetuning-6b24226618bf76c18acb5cc6).
+[`Tool Error Analysis Finetuning` model collection](https://huggingface.co/collections/Tool-Deference/tool-error-analysis-finetuning-6b246020da662bc1c84d6a37).
 
 ## Reproducing the paper
 
