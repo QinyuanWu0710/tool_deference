@@ -46,6 +46,13 @@ needs `OPENAI_API_KEY`).
 The deterministic Dolci subset and wrong-tool SFT datasets are built with the
 pipeline documented in [`training/README.md`](training/README.md).
 
+For the SFT experiments, use the published
+[`clean 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-clean)
+and
+[`wrong-tool-augmented 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-augmented)
+datasets. The training guide also documents how to regenerate both artifacts
+from the original Dolci dataset for auditing or customization.
+
 ## Reproducing the paper
 
 ### 1. Run the models
