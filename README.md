@@ -53,6 +53,9 @@ and
 datasets. The training guide also documents how to regenerate both artifacts
 from the original Dolci dataset for auditing or customization.
 
+Released clean and augmented checkpoints are grouped in the
+[`Tool Error Analysis Finetuning` model collection](https://huggingface.co/collections/aflah/tool-error-analysis-finetuning-6b24226618bf76c18acb5cc6).
+
 ## Reproducing the paper
 
 ### 1. Run the models
