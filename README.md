@@ -58,43 +58,7 @@ Released clean and augmented checkpoints are grouped in the
 
 ## Reproducing the paper
 
-### 1. Train the SFT intervention (Section 6.2)
-
-The intervention compares full-parameter SFT on the
-[`clean 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-clean)
-and
-[`wrong-tool-augmented 10K`](https://huggingface.co/datasets/aflah/dolci-tool-use-10k-augmented)
-datasets. The 18 final YAMLs in `training/configs/models/` cover clean and
-augmented runs for nine Qwen2.5/Qwen3 model sizes.
-
-```bash
-uv sync --python 3.12 --extra train
-uv run wandb login
-
-# One-GPU models: select any corresponding clean or augmented YAML.
-CUDA_VISIBLE_DEVICES=0 uv run --extra train python \
-  src/tool_deference/training/train_sft.py \
-  --config training/configs/models/qwen3-4b-clean.yaml
-
-# Two-GPU Qwen3 models (use accelerate_fsdp_qwen2.yaml for Qwen2.5).
-CUDA_VISIBLE_DEVICES=0,1 uv run --extra train accelerate launch \
-  --config_file training/configs/accelerate/accelerate_fsdp_qwen3.yaml \
-  src/tool_deference/training/train_sft.py \
-  --config training/configs/models/qwen3-8b-augmented.yaml
-```
-
-Each run performs one epoch of BF16 full fine-tuning at sequence length 4,096
-with effective batch size 16, learning rate `1e-5`, no packing, and
-FlashAttention 2. Consolidated checkpoints, including tokenizer and chat
-template, are written to `<output_dir>/final_model_step_<step>/`.
-
-Use the [released checkpoint collection](https://huggingface.co/collections/aflah/tool-error-analysis-finetuning-6b24226618bf76c18acb5cc6)
-to reproduce evaluation without retraining. The complete
-[`training/README.md`](training/README.md) gives the model/config matrix,
-published-dataset loading instructions, and the five-stage procedure for
-regenerating the datasets from Dolci.
-
-### 2. Run the models
+### 1. Run the models
 
 ```bash
 # open-weight models (serves vLLM; tool-call parser chosen per model)
@@ -122,7 +86,7 @@ Traces are written to `results/traces/{task}/{model}/{setting}.jsonl`
 (Weather: `results/traces/weather/{model}/{setting}/month_{M}.jsonl`), one JSON record per episode with the
 full request/response events.
 
-### 3. Extract internal knowledge (Section 3.5)
+### 2. Extract internal knowledge (Section 3.5)
 
 ```bash
 MODEL=qwen3-4b-it MODEL_PATH=/path/to/Qwen3-4B-Instruct-2507 bash scripts/run_knowledge.sh
@@ -133,6 +97,12 @@ OPENAI_API_KEY=... MODEL=gpt-5.6-luna bash scripts/run_knowledge.sh
   normalised over the options → `results/knowledge/{task}/{model}/option_probabilities.jsonl`.
 * Weather: sampled no-tool temperature estimates (temperature 1, top-p 1, ≤ 512 tokens) →
   `results/knowledge/weather/{model}/point_samples.jsonl`.
+
+### 3. Reproduce the SFT intervention (Section 6.2)
+
+For the clean and wrong-tool-augmented datasets, released checkpoints, data
+generation procedure, per-model configurations, and training commands, see
+the dedicated [`training/README.md`](training/README.md).
 
 
 ## Harness settings
